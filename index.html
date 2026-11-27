@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Barbearia 87 Club — Desde 2018. Cortes clássicos e modernos, degradê navalhado, barboterapia e atendimento profissional com hora marcada." />
+  <title>Barbearia 87 Club | Tradição &amp; Estilo Desde 2018</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Faixa Barber Pole no topo -->
+  <div class="barber-stripe" aria-hidden="true"></div>
+
+  <!-- Navegação Principal -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Barbearia 87 Club - Início">
+        <div class="brand-logo-wrap">
+          <img src="assets/img/logo-87club.jpg" alt="Logo Barbearia 87 Club" class="brand-logo" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">BARBEARIA 87 CLUB</span>
+          <span class="brand-sub">Desde 2018</span>
+        </div>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a href="#inicio" class="nav-link active">Início</a>
+        <a href="#servicos" class="nav-link">Serviços</a>
+        <a href="#portfolio" class="nav-link">Portfólio</a>
+        <a href="#sobre" class="nav-link">A Barbearia</a>
+        <a href="#avaliacoes" class="nav-link">Avaliações</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://www.fresha.com/pt/a/barbearia-87-club-sao-paulo-rua-sao-joao-del-rei-124-m07l6kd7" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          <span>Agendar no Fresha</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg">
+        <img src="assets/img/barbeiro-acao.jpg" alt="Barbeiro da 87 Club em atendimento" class="hero-bg-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span>DESDE 2018 • TRADIÇÃO &amp; PRECISÃO</span>
+          </div>
+
+          <h1 class="hero-title">
+            O CORTE CERTO.<br />
+            A EXPERIÊNCIA <span class="text-accent">87 CLUB.</span>
+          </h1>
+
+          <p class="hero-desc">
+            Degradê navalhado de alta precisão, barboterapia com produtos profissionais e um ambiente pensado para quem valoriza estilo, conforto e pontualidade.
+          </p>
+
+          <div class="hero-cta">
+            <a href="https://www.fresha.com/pt/a/barbearia-87-club-sao-paulo-rua-sao-joao-del-rei-124-m07l6kd7" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+              Agendar pelo Fresha
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#servicos" class="btn btn-outline btn-lg">Ver Serviços &amp; Valores</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong class="stat-number">8+</strong>
+              <span class="stat-label">Anos de tradição</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong class="stat-number">4.9 ★</strong>
+              <span class="stat-label">Avaliação média</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong class="stat-number">5.000+</strong>
+              <span class="stat-label">Cortes realizados</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase reveal">
+          <div class="showcase-card">
+            <div class="showcase-logo-frame">
+              <img src="assets/img/logo-87club.jpg" alt="Brasão Oficial Barbearia 87 Club Desde 2018" />
+            </div>
+            <div class="showcase-info">
+              <div class="status-pill" id="heroOpenStatus">
+                <span class="status-dot"></span>
+                <span class="status-text">Verificando horário...</span>
+              </div>
+              <p class="showcase-hours">Segunda a Sábado • Agendamento via Fresha</p>
+              <a href="https://www.fresha.com/pt/a/barbearia-87-club-sao-paulo-rua-sao-joao-del-rei-124-m07l6kd7" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-full">
+                Ver horários disponíveis no Fresha
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#diferenciais" class="scroll-indicator" aria-label="Rolar para baixo">
+        <span>Explorar</span>
+        <div class="scroll-mouse"></div>
+      </a>
+    </section>
+
+    <!-- Faixa de Diferenciais -->
+    <section class="features-bar" id="diferenciais">
+      <div class="container features-grid">
+        <div class="feature-item reveal">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+          </div>
+          <div>
+            <h3>Acabamento Navalhado</h3>
+            <p>Fade limpo, linhas precisas e visagismo sob medida.</p>
+          </div>
+        </div>
+
+        <div class="feature-item reveal">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <h3>Produtos Profissionais</h3>
+            <p>Linha premium para hidratação, alinhamento e modelagem.</p>
+          </div>
+        </div>
+
+        <div class="feature-item reveal">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <h3>Hora Marcada</h3>
+            <p>Agendamento rápido online, sem filas e sem espera.</p>
+          </div>
+        </div>
+
+        <div class="feature-item reveal">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          </div>
+          <div>
+            <h3>Ambiente 87 Club</h3>
+            <p>Cadeiras clássicas capitonê, climatização e boa resenha.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Serviços -->
+    <section class="section services-section" id="servicos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">CARDÁPIO DE SERVIÇOS</span>
+          <h2 class="section-title">CUIDADO COMPLETO PARA <span class="text-accent">CABELO &amp; BARBA</span></h2>
+          <p class="section-subtitle">
+            Escolha o serviço ideal para o seu estilo. Todos os cortes incluem lavagem opcional e finalização com pomada profissional.
+          </p>
+        </div>
+
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filtrar serviços">
+          <button class="filter-tab active" data-service-filter="todos" role="tab" aria-selected="true">Todos</button>
+          <button class="filter-tab" data-service-filter="cabelo" role="tab" aria-selected="false">Cabelo</button>
+          <button class="filter-tab" data-service-filter="barba" role="tab" aria-selected="false">Barba</button>
+          <button class="filter-tab" data-service-filter="combos" role="tab" aria-selected="false">Combos</button>
+          <button class="filter-tab" data-service-filter="tratamentos" role="tab" aria-selected="false">Tratamentos</button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <!-- Renderizado via JS para manter sincronizado com o Agendamento -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Portfólio / Galeria -->
+    <section class="section portfolio-section" id="portfolio">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">NOSSO TRABALHO NA PRÁTICA</span>
+          <h2 class="section-title">GALERIA <span class="text-accent">87 CLUB</span></h2>
+          <p class="section-subtitle">
+            Resultados reais feitos nas nossas cadeiras. Clique em qualquer foto para ampliar e ver os detalhes do acabamento.
+          </p>
+        </div>
+
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filtrar galeria">
+          <button class="filter-tab active" data-gallery-filter="todos" role="tab" aria-selected="true">Todos</button>
+          <button class="filter-tab" data-gallery-filter="cortes" role="tab" aria-selected="false">Cortes</button>
+          <button class="filter-tab" data-gallery-filter="barba" role="tab" aria-selected="false">Barba &amp; Terapia</button>
+          <button class="filter-tab" data-gallery-filter="espaco" role="tab" aria-selected="false">Nosso Espaço</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-item reveal" data-category="cortes" data-title="Degradê Navalhado (Mid Fade)" data-desc="Transição limpa e acabamento na navalha com textura natural no topo.">
+            <img src="assets/img/corte-fade.jpg" alt="Corte degradê navalhado feito na Barbearia 87 Club" loading="lazy" />
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Cortes</span>
+              <h4>Degradê Navalhado</h4>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="cortes" data-title="Clássico Social &amp; Fade" data-desc="Elegância atemporal com laterais bem graduadas e finalização alinhada.">
+            <img src="assets/img/corte-classico.jpg" alt="Corte social clássico com degradê lateral" loading="lazy" />
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Cortes</span>
+              <h4>Clássico Social Fade</h4>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="barba" data-title="Barboterapia &amp; Alinhamento" data-desc="Tratamento disciplinador redutor de volume para barba macia, alinhada e hidratada.">
+            <img src="assets/img/barboterapia.jpg" alt="Tratamento disciplinador de barba com produto profissional" loading="lazy" />
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Barba</span>
+              <h4>Barboterapia Disciplinadora</h4>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="cortes" data-title="Freestyle &amp; Desenho na Nuca" data-desc="Riscos precisos e acabamento personalizado na navalha.">
+            <img src="assets/img/corte-freestyle.jpg" alt="Corte com risco freestyle na nuca" loading="lazy" />
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Cortes</span>
+              <h4>Acabamento Freestyle</h4>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="espaco" data-title="Atendimento Personalizado" data-desc="Cuidado nos mínimos detalhes, do corte à sobrancelha na navalha.">
+            <img src="assets/img/barbeiro-acao.jpg" alt="Barbeiro realizando acabamento na navalha" loading="lazy" />
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Atendimento</span>
+              <h4>Precisão na Navalha</h4>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="espaco" data-title="Estrutura Profissional" data-desc="Cadeiras clássicas estofadas em capitonê e bancada completa de produtos.">
+            <img src="assets/img/interior-cadeiras.jpg" alt="Interior da Barbearia 87 Club com cadeiras pretas clássicas" loading="lazy" />
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Espaço</span>
+              <h4>Interior 87 Club</h4>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Sobre a Barbearia -->
+    <section class="section about-section" id="sobre">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-img-main">
+            <img src="assets/img/fachada-87club.jpg" alt="Fachada da Barbearia 87 Club" loading="lazy" />
+            <div class="about-year-badge">
+              <span>DESDE</span>
+              <strong>2018</strong>
+            </div>
+          </div>
+          <div class="about-img-secondary">
+            <img src="assets/img/interior-cadeiras.jpg" alt="Cadeiras clássicas da Barbearia 87 Club" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-kicker">NOSSA HISTÓRIA</span>
+          <h2 class="section-title">MAIS QUE UM CORTE.<br />UM <span class="text-accent">CLUBE</span> DE ESTILO.</h2>
+          <p class="about-text">
+            Fundada em 2018, a <strong>Barbearia 87 Club</strong> nasceu com a proposta de resgatar a essência da barbearia tradicional aliada às técnicas mais atuais do mercado masculino.
+          </p>
+          <p class="about-text">
+            Cada atendimento é feito sem pressa, respeitando o formato do rosto, o caimento natural do fio e a personalidade de cada cliente. Do degradê bem disfarçado ao tratamento disciplinador de barba, aqui você sai renovado.
+          </p>
+
+          <ul class="about-list">
+            <li>
+              <span class="check-icon">✓</span>
+              <span>Equipamentos esterilizados e lâminas 100% descartáveis</span>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <span>Especialistas em degradê navalhado, clássico e barba cheia</span>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <span>Atendimento adulto e infantil em ambiente familiar e descontraído</span>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <span>Produtos profissionais disponíveis também para levar para casa</span>
+            </li>
+          </ul>
+
+          <div class="about-actions">
+            <a href="https://www.fresha.com/pt/a/barbearia-87-club-sao-paulo-rua-sao-joao-del-rei-124-m07l6kd7" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Agendar no Fresha</a>
+            <a href="#contato" class="btn btn-ghost">Como chegar →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Depoimentos -->
+    <section class="section reviews-section" id="avaliacoes">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">QUEM CORTA, RECOMENDA</span>
+          <h2 class="section-title">AVALIAÇÕES DOS <span class="text-accent">CLIENTES</span></h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p class="review-text">
+              "Melhor degradê da região! O acabamento na navalha é surreal e o pessoal respeita muito o horário agendado. Frequento desde 2019 e não troco por nada."
+            </p>
+            <div class="review-author">
+              <div class="author-avatar">RM</div>
+              <div>
+                <strong>Rafael Mendes</strong>
+                <span>Cliente há 6 anos</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p class="review-text">
+              "Fiz a barboterapia com disciplinador e minha barba ficou outra! Ambiente super organizado, cadeiras confortáveis e atendimento nota 10."
+            </p>
+            <div class="review-author">
+              <div class="author-avatar">LS</div>
+              <div>
+                <strong>Lucas Santana</strong>
+                <span>Cliente verificado</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p class="review-text">
+              "Trago meu filho sempre aqui também. Muita paciência no atendimento, os riscos na nuca ficam perfeitos e o clima da barbearia é excelente."
+            </p>
+            <div class="review-author">
+              <div class="author-avatar">CP</div>
+              <div>
+                <strong>Carlos Pereira</strong>
+                <span>Cliente verificado</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Contato & Localização -->
+    <section class="section contact-section" id="contato">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-kicker">VISITE A 87 CLUB</span>
+          <h2 class="section-title">HORÁRIOS &amp; <span class="text-accent">LOCALIZAÇÃO</span></h2>
+          <p class="section-subtitle contact-sub">
+            Fácil acesso e ambiente pronto para te receber. Agende seu horário online ou chame diretamente no WhatsApp.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h4>Endereço</h4>
+                <p>Rua São João del-Rei, 124 — Loja 3<br />Bosque dos Eucaliptos, São José dos Campos - SP<br />CEP 12233-190</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <h4>Horário de Funcionamento</h4>
+                <ul class="hours-list">
+                  <li><span>Segunda</span><strong>09:00–13:00 • 14:00–18:00</strong></li>
+                  <li><span>Terça a Sexta</span><strong>09:00–13:00 • 14:00–19:00</strong></li>
+                  <li><span>Sábado</span><strong>09:00–13:00 • 14:00–18:00</strong></li>
+                  <li><span>Domingo</span><strong>Fechado</strong></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </div>
+              <div>
+                <h4>Agendamento Oficial</h4>
+                <p>Agenda online em tempo real pela plataforma <strong>Fresha</strong> — escolha seu barbeiro e horário sem espera.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-cta-box reveal">
+          <div class="cta-box-inner">
+            <img src="assets/img/logo-87club.jpg" alt="Logo Barbearia 87 Club" class="cta-box-logo" />
+            <span class="fresha-badge">AGENDAMENTO OFICIAL VIA FRESHA</span>
+            <h3>PRONTO PARA RENOVAR O VISUAL?</h3>
+            <p>Reserve sua cadeira em segundos direto na nossa agenda oficial do Fresha com confirmação imediata.</p>
+            <a href="https://www.fresha.com/pt/a/barbearia-87-club-sao-paulo-rua-sao-joao-del-rei-124-m07l6kd7" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg btn-full">
+              Agendar Agora no Fresha
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Rua+S%C3%A3o+Jo%C3%A3o+del-Rei,+124+-+Bosque+dos+Eucaliptos,+S%C3%A3o+Jos%C3%A9+dos+Campos+-+SP" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">
+              Abrir rota no Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="barber-stripe" aria-hidden="true"></div>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/img/logo-87club.jpg" alt="Barbearia 87 Club" />
+        <div>
+          <strong>BARBEARIA 87 CLUB</strong>
+          <span>Tradição, estilo e respeito desde 2018.</span>
+        </div>
+      </div>
+      <p class="footer-copy">© <span id="currentYear">2026</span> Barbearia 87 Club. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante Agendamento Fresha -->
+  <a href="https://www.fresha.com/pt/a/barbearia-87-club-sao-paulo-rua-sao-joao-del-rei-124-m07l6kd7" target="_blank" rel="noopener noreferrer" class="fresha-fab" aria-label="Agendar horário no Fresha">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+    <span>Agendar no Fresha</span>
+  </a>
+
+  <!-- Lightbox da Galeria -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fechar imagem">✕</button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg" />
+      <div class="lightbox-info">
+        <h4 id="lightboxTitle"></h4>
+        <p id="lightboxDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
