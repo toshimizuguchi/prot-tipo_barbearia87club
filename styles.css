@@ -1727,6 +1727,8 @@ button, input, select {
 
   .hero-showcase {
     max-width: 420px;
+    width: 100%;
+    margin-inline: auto;
   }
 
   .features-grid {
@@ -1750,6 +1752,8 @@ button, input, select {
     background: rgba(11, 12, 15, 0.98);
     border-bottom: 1px solid var(--border-subtle);
     flex-direction: column;
+    align-items: center;
+    text-align: center;
     padding: 24px;
     gap: 18px;
     transform: translateY(-130%);
@@ -1768,6 +1772,175 @@ button, input, select {
     display: none;
   }
 
+  /* Centralização geral no Mobile */
+  .hero {
+    padding: 48px 0 72px;
+  }
+
+  .hero-content {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-desc {
+    margin-inline: auto;
+  }
+
+  .hero-cta {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .hero-stats {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .stat-item {
+    align-items: center;
+    text-align: center;
+  }
+
+  .feature-item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .service-card {
+    align-items: center;
+    text-align: center;
+  }
+
+  .service-top {
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .service-footer {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .gallery-caption {
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-content {
+    text-align: center;
+  }
+
+  .about-content .section-title {
+    text-align: center;
+  }
+
+  .about-list {
+    justify-items: center;
+  }
+
+  .about-list li {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .about-actions {
+    justify-content: center;
+  }
+
+  .review-card {
+    align-items: center;
+    text-align: center;
+  }
+
+  .review-author {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .contact-info,
+  .contact-info .section-title,
+  .contact-sub {
+    text-align: center;
+  }
+
+  .contact-item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hours-list {
+    min-width: 0;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .hours-list li {
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding-bottom: 88px;
+  }
+
+  .footer-brand {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .booking-fab {
+    left: 50%;
+    right: auto;
+    bottom: 18px;
+    transform: translateX(-50%);
+    white-space: nowrap;
+  }
+
+  .booking-fab:hover {
+    transform: translate(-50%, -3px);
+  }
+
+  .modal-header {
+    text-align: center;
+    position: relative;
+    justify-content: center;
+    padding-inline: 42px;
+  }
+
+  .modal-close {
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+
+  .history-card {
+    text-align: center;
+  }
+
+  .history-card-top {
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .history-card-actions {
+    justify-content: center;
+  }
+
   .services-grid,
   .gallery-grid,
   .plans-grid,
@@ -1782,9 +1955,15 @@ button, input, select {
     grid-template-columns: repeat(3, 1fr);
   }
 
+  .about-media {
+    padding-bottom: 36px;
+  }
+
   .about-img-secondary {
-    right: 8px;
-    width: 58%;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    width: 66%;
   }
 
   .scroll-indicator {
