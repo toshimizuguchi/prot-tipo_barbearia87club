@@ -40,10 +40,10 @@
       </nav>
 
       <div class="header-actions">
-        <a href="https://www.fresha.com/pt/a/barbearia-87-club-sao-paulo-rua-sao-joao-del-rei-124-m07l6kd7" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-          <span>Agendar no Fresha</span>
+        <button type="button" class="btn btn-primary btn-sm" data-open-booking>
+          <span>Agendar Horário</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-        </a>
+        </button>
 
         <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
           <span></span>
@@ -79,10 +79,10 @@
           </p>
 
           <div class="hero-cta">
-            <a href="https://www.fresha.com/pt/a/barbearia-87-club-sao-paulo-rua-sao-joao-del-rei-124-m07l6kd7" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
-              Agendar pelo Fresha
+            <button type="button" class="btn btn-primary btn-lg" data-open-booking>
+              Agendar Horário
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </a>
+            </button>
             <a href="#servicos" class="btn btn-outline btn-lg">Ver Serviços &amp; Valores</a>
           </div>
 
@@ -114,10 +114,10 @@
                 <span class="status-dot"></span>
                 <span class="status-text">Verificando horário...</span>
               </div>
-              <p class="showcase-hours">Segunda a Sábado • Agendamento via Fresha</p>
-              <a href="https://www.fresha.com/pt/a/barbearia-87-club-sao-paulo-rua-sao-joao-del-rei-124-m07l6kd7" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-full">
-                Ver horários disponíveis no Fresha
-              </a>
+              <p class="showcase-hours">Segunda a Sábado • Agendamento via Google Agenda</p>
+              <button type="button" class="btn btn-secondary btn-full" data-open-booking>
+                Ver horários disponíveis
+              </button>
             </div>
           </div>
         </div>
@@ -315,7 +315,7 @@
           </ul>
 
           <div class="about-actions">
-            <a href="https://www.fresha.com/pt/a/barbearia-87-club-sao-paulo-rua-sao-joao-del-rei-124-m07l6kd7" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Agendar no Fresha</a>
+            <button type="button" class="btn btn-primary" data-open-booking>Agendar Horário</button>
             <a href="#contato" class="btn btn-ghost">Como chegar →</a>
           </div>
         </div>
@@ -418,7 +418,7 @@
               </div>
               <div>
                 <h4>Agendamento Oficial</h4>
-                <p>Agenda online em tempo real pela plataforma <strong>Fresha</strong> — escolha seu barbeiro e horário sem espera.</p>
+                <p>Agenda online integrada ao <strong>Google Agenda</strong> — escolha seu serviço, barbeiro e horário direto pelo site.</p>
               </div>
             </div>
           </div>
@@ -427,12 +427,12 @@
         <div class="contact-cta-box reveal">
           <div class="cta-box-inner">
             <img src="assets/img/logo-87club.jpg" alt="Logo Barbearia 87 Club" class="cta-box-logo" />
-            <span class="fresha-badge">AGENDAMENTO OFICIAL VIA FRESHA</span>
+            <span class="calendar-badge">INTEGRADO AO GOOGLE AGENDA</span>
             <h3>PRONTO PARA RENOVAR O VISUAL?</h3>
-            <p>Reserve sua cadeira em segundos direto na nossa agenda oficial do Fresha com confirmação imediata.</p>
-            <a href="https://www.fresha.com/pt/a/barbearia-87-club-sao-paulo-rua-sao-joao-del-rei-124-m07l6kd7" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg btn-full">
-              Agendar Agora no Fresha
-            </a>
+            <p>Reserve sua cadeira em segundos direto pelo site e receba o evento salvo no Google Agenda.</p>
+            <button type="button" class="btn btn-primary btn-lg btn-full" data-open-booking>
+              Agendar Agora
+            </button>
             <a href="https://www.google.com/maps/search/?api=1&query=Rua+S%C3%A3o+Jo%C3%A3o+del-Rei,+124+-+Bosque+dos+Eucaliptos,+S%C3%A3o+Jos%C3%A9+dos+Campos+-+SP" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">
               Abrir rota no Google Maps
             </a>
@@ -457,11 +457,138 @@
     </div>
   </footer>
 
-  <!-- Botão Flutuante Agendamento Fresha -->
-  <a href="https://www.fresha.com/pt/a/barbearia-87-club-sao-paulo-rua-sao-joao-del-rei-124-m07l6kd7" target="_blank" rel="noopener noreferrer" class="fresha-fab" aria-label="Agendar horário no Fresha">
+  <!-- Botão Flutuante de Agendamento -->
+  <button type="button" class="booking-fab" data-open-booking aria-label="Agendar horário pelo Google Agenda">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-    <span>Agendar no Fresha</span>
-  </a>
+    <span>Agendar Horário</span>
+  </button>
+
+  <!-- Modal de Agendamento Integrado ao Google Agenda -->
+  <div class="modal-backdrop" id="bookingModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal-dialog modal-dialog-lg">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker">AGENDAMENTO ONLINE • GOOGLE AGENDA</span>
+          <h3 id="bookingModalTitle">Reserve Seu Horário na 87 Club</h3>
+        </div>
+        <button type="button" class="modal-close" id="bookingClose" aria-label="Fechar agendamento">✕</button>
+      </div>
+
+      <!-- Abas: Novo Agendamento / Meus Agendamentos -->
+      <div class="modal-tabs" role="tablist">
+        <button type="button" class="modal-tab active" data-booking-tab="new" role="tab" aria-selected="true">Novo Agendamento</button>
+        <button type="button" class="modal-tab" data-booking-tab="history" role="tab" aria-selected="false">
+          Meus Agendamentos <span class="tab-count" id="savedBookingsCount">0</span>
+        </button>
+      </div>
+
+      <!-- Painel: Formulário de Agendamento -->
+      <div id="bookingNewPanel">
+        <form class="booking-form" id="bookingForm" novalidate>
+          <!-- Seleção de Serviços -->
+          <div class="form-group">
+            <label>1. Escolha o(s) serviço(s) *</label>
+            <div class="service-picker" id="bookingServicePicker" role="group" aria-label="Lista de serviços">
+              <!-- Preenchido via JS -->
+            </div>
+            <span class="form-hint" id="serviceHint">Você pode selecionar um ou mais serviços.</span>
+          </div>
+
+          <!-- Profissional e Data -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bookingBarber">2. Barbeiro</label>
+              <select id="bookingBarber" name="barber">
+                <!-- Preenchido via JS -->
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="bookingDate">3. Data *</label>
+              <input type="date" id="bookingDate" name="date" required />
+            </div>
+          </div>
+
+          <!-- Horários Disponíveis -->
+          <div class="form-group">
+            <div class="label-row">
+              <label>4. Horário disponível *</label>
+              <span class="slots-status" id="slotsStatus"></span>
+            </div>
+            <div class="time-slots" id="bookingTimeSlots" role="radiogroup" aria-label="Horários disponíveis">
+              <!-- Preenchido via JS -->
+            </div>
+          </div>
+
+          <!-- Dados do Cliente -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="clientName">5. Seu nome *</label>
+              <input type="text" id="clientName" name="clientName" placeholder="Ex.: João Silva" autocomplete="name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="clientPhone">WhatsApp / Telefone *</label>
+              <input type="tel" id="clientPhone" name="clientPhone" placeholder="(12) 99999-9999" autocomplete="tel" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="clientEmail">E-mail (para convite no Google Agenda)</label>
+              <input type="email" id="clientEmail" name="clientEmail" placeholder="seuemail@gmail.com" autocomplete="email" />
+            </div>
+
+            <div class="form-group">
+              <label for="clientNotes">Observações (opcional)</label>
+              <input type="text" id="clientNotes" name="clientNotes" placeholder="Ex.: Degradê navalhado, risco lateral..." />
+            </div>
+          </div>
+
+          <!-- Resumo em Tempo Real -->
+          <div class="booking-summary" id="bookingSummary">
+            Selecione pelo menos um serviço, data e horário para visualizar o resumo.
+          </div>
+
+          <div class="form-error" id="bookingError" role="alert" hidden></div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-full" id="bookingSubmitBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <span>Confirmar e Agendar no Google Agenda</span>
+          </button>
+        </form>
+
+        <!-- Tela de Confirmação / Sucesso -->
+        <div class="booking-success" id="bookingSuccess" hidden>
+          <div class="success-icon">✓</div>
+          <h4>Agendamento Confirmado!</h4>
+          <p id="successSubtitle">Seu horário foi reservado. Salve também no seu Google Agenda abaixo.</p>
+
+          <div class="success-details" id="successDetails"></div>
+
+          <div class="success-actions">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg btn-full" id="googleCalendarBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Abrir no Google Agenda
+            </a>
+            <button type="button" class="btn btn-outline btn-full" id="downloadIcsBtn">
+              Baixar convite (.ics) para Calendário
+            </button>
+            <button type="button" class="btn btn-ghost btn-full" id="newBookingBtn">
+              Fazer outro agendamento
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Painel: Meus Agendamentos Salvos -->
+      <div id="bookingHistoryPanel" hidden>
+        <div class="history-list" id="bookingHistoryList">
+          <!-- Preenchido via JS -->
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- Lightbox da Galeria -->
   <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
